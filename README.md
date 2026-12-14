@@ -60,5 +60,45 @@ Unity 6.2 project for Virtual and Augmented Reality Course - MEIC with **Vuforia
 
 ---
 
-## Project Structure
+## Project overview
+
+An interactive **Augmented Reality (AR) Solar System exploration application** built with **Unity** and **Vuforia**. 
+
+Using two physical image targets (representing the **Sun** and a **Planet**), the user can project a 3D Sun casting dynamic light onto the current target planet, alongside a space probe positioned next to the Sun ready for launch. The application guides the user through a sequential planetary exploration mission—starting with **Mercury**, progressing to **Venus**, and continuing through the Solar System.
+
+## AR Image Targets
+
+To run the AR experience, print or display the two Vuforia image markers in front of the camera:
+* **Sun Marker (`Sun_Target`):** Renders the 3D Sun (acting as the primary light source) and the space probe.
+* **Planet Marker (`Planet_Target`):** Renders the active target planet (only one planet is active in the scene at a time).
+
+
+| Sun Marker | Planet Marker |
+| :---: | :---: |
+| <img width="236" height="236" alt="sun" src="https://github.com/user-attachments/assets/f2ca273c-2a34-4050-aac6-e375e92eccdc" /> | <img width="236" height="236" alt="earth" src="https://github.com/user-attachments/assets/fe31f939-39eb-4564-b793-1529b0d07b12" /> |
+
+
+## How It Works & Controls
+
+1. **Setup:** Point the webcam at both the **Sun** and **Planet** markers so they appear together in the scene.
+2. **Switch View (`V`):** Press **`V`** to toggle between the standard AR webcam feed and the **Space Probe first-person camera** (with a deep-space background).
+3. **Navigate the Probe:** Fly the probe toward the target planet using the following controls:
+   * **`W` / `A` / `S` / `D`** — Move forward, left, backward, and right
+   * **`1`** — Ascend (move up)
+   * **`2`** — Descend (move down)
+4. **Planetary Collision & Info Dashboard:** When the probe collides with the active planet (starting with Mercury), an **educational UI dashboard** pops up displaying scientific facts and curiosities about that planet.
+5. **Progress to Next Planet (`X`):** Press **`X`** to close the information dashboard. The current planet is replaced by the next planet in sequence (e.g., Mercury -> Venus), allowing you to continue the mission.
+
+## Screenshots
+
+| AR camera featuring Mercury | Space probe camera before Mercury collision |
+| :---: | :---: |
+| <img width="1038" height="659" alt="image" src="https://github.com/user-attachments/assets/1b704c99-c7f2-46ce-a01d-f4488a14c3f6" /> | <img width="1038" height="659" alt="image" src="https://github.com/user-attachments/assets/6fb982ea-215a-4d8e-9d82-d8b8bd9c028b" />
+ |
+
+| AR camera featuring Jupiter | Space probe camera after Jupiter collision and its dashboard |
+| :---: | :---: |
+| <img width="576" height="524" alt="image" src="https://github.com/user-attachments/assets/c84071bb-f397-4bc7-aff3-8663a8f87bc6" /> | <img width="576" height="324" alt="image" src="https://github.com/user-attachments/assets/64940bbf-a447-4876-8b6d-b5e245c9007a" />
+
+ |
 
